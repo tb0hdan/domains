@@ -72,7 +72,7 @@ You can support this project by doing any combination of the following:
 
 # Trusted by
 
-[![CloudSEK](https://raw.githubusercontent.com/tb0hdan/domains/master/logos/CloudSEK.jpg)](https://cloudsek.com)
+See [DomainsProject About section](https://domainsproject.org/#about)
 
 # Using dataset
 This repository employs [Git LFS](https://git-lfs.github.com/) technology, therefore user
